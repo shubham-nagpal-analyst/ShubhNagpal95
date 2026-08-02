@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there, I'm Shubham Nagpal 👋
+### Content Quality Professional | Data Analytics Practitioner
 
-<!--
-**ShubhNagpal95/ShubhNagpal95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I bridge operational precision with analytical insight. With a strong background in content safety and quality metrics at TaskUs, I leverage **SQL, Power BI, and Advanced Excel** to transform raw datasets into actionable visual insights and business metrics.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Stack & Tools
+
+- **Database Querying & Analysis:** SQL (Joins, Subqueries, Aggregations, CASE statements)
+- **Business Intelligence & Dashboards:** Power BI (Data Modeling, DAX, Power Query)
+- **Advanced Spreadsheet Analytics:** Microsoft Excel (Power Pivot, XLOOKUP, Pivot Tables, Data Validation)
+
+---
+
+### 📊 Featured Analytics Projects
+
+| Project Name | Primary Tool | Description | Repository / Links |
+| :--- | :---: | :--- | :---: |
+| **Power BI Analytics Dashboard** | `Power BI` | Interactive dashboard visualizing sales, operational trends, and key performance metrics. | [View Project](./) |
+| **SQL Database Exploration** | `SQL` | Complex data querying, aggregation, and conditional analysis solving real-world data problems. | [View Project](./) |
+| **Advanced Excel Financial / KPI Model** | `Excel` | Data modeling using Power Pivot, automated reporting formulas, and dynamic chart visualizations. | [View Project](./) |
+
+---
+
+### 📬 Connect with Me
+
+- **LinkedIn:** [shubham-nagpal-analytics](https://www.linkedin.com/in/shubham-nagpal-analytics)
+- **Email:** [shubhnagpal95@gmail.com](mailto:shubhnagpal95@gmail.com)
+
+---
