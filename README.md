@@ -18,7 +18,7 @@ I bridge operational precision with analytical insight. With a strong background
 | Project Name | Primary Tool | Description | Repository / Links |
 | :--- | :---: | :--- | :---: |
 | **PowerBI Business Insights 360 Analytics Dashboard** | `Power BI` | Interactive dashboard visualizing sales, operational trends, and key performance metrics. | [View Project](https://github.com/shubham-nagpal-analyst/PowerBI-Business-Insights-360) |
-| **SQL Database Exploration** | `SQL` | Complex data querying, aggregation, and conditional analysis solving real-world data problems. | [View Project](https://github.com/shubham-nagpal-analyst/SQL-Data-Exploration) |
+| **AtliQ Hardware Sales & Performance Analytics** | `SQL` | Complex data querying, aggregation, and conditional analysis solving real-world data problems. | [View Project](https://github.com/shubham-nagpal-analyst/SQL-Data-Exploration) |
 | **AtliQ Hardwares - Sales & Finance Analytics Project** | `Excel` | Data modeling using Power Pivot, automated reporting formulas, and dynamic chart visualizations. | [View Project](https://github.com/shubham-nagpal-analyst/Atliq-Sales-and-Finance-Analytics-using-Advance-Excel) |
 
 ---
